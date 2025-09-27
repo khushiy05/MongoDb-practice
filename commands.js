@@ -5,3 +5,21 @@ db.students.insertOne({
 })
 
 
+db.subjects.insertMany([
+    {
+        name: "Khushi", 
+        course: "B.Tech", 
+        city: "Nagpur"
+    },
+    {
+        name: "Srushti", 
+        course: "BCA", 
+        city: "Nagpur"
+    },
+    {
+        name: "Diya", 
+        course: "B.Tech", 
+        city: "Nagpur"
+    },
+])
+
